@@ -1,6 +1,6 @@
-// Fill these in from Supabase: Project Settings > API.
-// The "anon public" key is safe to put here. Never put the "service_role" key here.
+// Supabase project link and publishable key (safe to be public).
+// Never put the "secret" or "service_role" key here.
 window.COSTMERS = {
-  url: "https://YOUR-PROJECT.supabase.co",
-  key: "YOUR-ANON-PUBLIC-KEY"
+  url: "https://ruifqnrewtjnaexsrisx.supabase.co",
+  key: "sb_publishable_kMcWIixOn9j9UV_ZEtjUYA_kxq4S2Z8"
 };
