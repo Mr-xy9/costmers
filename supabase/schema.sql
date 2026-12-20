@@ -39,6 +39,10 @@ create table if not exists public.files (
   added date default current_date
 );
 
+-- Newer Supabase projects do not grant table access by default.
+grant usage on schema public to authenticated;
+grant select, insert, update, delete on public.customers, public.tasks, public.files to authenticated;
+
 -- Only signed-in team members can read or change anything.
 alter table public.customers enable row level security;
 alter table public.tasks enable row level security;
